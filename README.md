@@ -1,5 +1,16 @@
 # Atividade Prática – Testes Automatizados de Solicitação de Cartão de Crédito
 
+## Evidencias dos Testes [Componente Extensionista]
+
+Abaixo é apresentado a captura de tela do terminal de resultados dos testes automatizados, após as alterações sobre correções terem sido realizadas nos arquivos de códigos e configurações das libs de testes.
+
+<img width="1356" height="770" alt="image" src="https://github.com/user-attachments/assets/3fc21042-e8b4-44fb-9ad2-3ceffcd117d3" />
+
+E sobre a formatação, que antes apresentava algumas inconsistencias, foram feitas modificações com o comando ```npx prettier --write "src/**/*.js" "tests/**/*.js"``` para aplicar as corrções automaticas de identações, remoção e adição de eventuais espaços, considerando o tamanho de identações, definido no arquivo ```.prettierrc```
+
+<img width="560" height="88" alt="image" src="https://github.com/user-attachments/assets/b1070ca5-c16e-4949-abf7-dfffe63bd192" />
+
+
 ## 1. Cenário
 
 Uma instituição financeira disponibiliza uma aplicação responsável por analisar solicitações de cartão de crédito. A função `solicitarCartao()`, implementada no arquivo `src/solicitaCartao.js`, recebe quatro parâmetros:
