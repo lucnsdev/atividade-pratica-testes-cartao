@@ -10,6 +10,17 @@ E sobre a formatação, que antes apresentava algumas inconsistencias, foram fei
 
 <img width="560" height="88" alt="image" src="https://github.com/user-attachments/assets/b1070ca5-c16e-4949-abf7-dfffe63bd192" />
 
+## GRUPO 07
+
+| Nome |
+|------|
+| **Rodrigo Lima Diôgo** |
+| **Júlio César Batista da Silva** |
+| **Francisco Robson Paulino Cruz** |
+| **Maria da Conceição Freitas Lopes** |
+| **Gabriela Araújo Lourenço** |
+| **Lucas do Nascimento Souza** |
+| **Thalyson de Sousa Batista Maia** |
 
 ## 1. Cenário
 
